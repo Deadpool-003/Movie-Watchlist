@@ -1,0 +1,223 @@
+body{
+    background-color:#0B0E14;
+    display:flex;
+    flex-direction: column;
+    margin:0;
+    padding: 0%;
+
+}
+
+.layout{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    width:97vw;
+    height:98vh;
+    gap:2vh;
+}
+
+.box1{
+    background-color:#0B0E14;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    height:10vh;
+    width:100%;
+    gap:1vh;    
+    position:relative;
+    
+}
+
+.movietext{
+    font-family:'Poppins',sans-serif;
+    font-size:3vh;
+    color:rgb(255,255,255);
+    font-weight:600;
+
+}
+.movieicon{
+    width:6vh;
+    height:6vh;
+}
+
+.text2{
+    font-family:'Poppins',sans-serif;
+    font-size:1.2vh;
+    color:rgb(255,255,255);
+    position: absolute;
+    top: 7vh;
+    left:7vh;
+
+}
+
+.searchbar{
+    position:relative;
+}
+
+.searchbar input{
+    width:45vw;
+    height:4vh;
+    border-radius:10px;
+    font-size:2vh;
+    padding:0.5vh 3vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    background-color: rgba(214, 212, 255, 0.18);
+    box-shadow: 0 0 10px rgba(88, 86, 214, 0.1);
+    border:1.5px solid grey;
+    color: white;
+    outline: none;
+
+    
+
+
+}
+
+.iocn{
+    font-size:2.5vh;
+}
+
+.iocn i{
+    color:white;
+    size:2vh;
+    position: absolute;
+    left:1.5vh;
+    top:1.4vh;
+
+
+}
+
+
+
+.addmovie{
+    position:relative;
+    right:5vw;
+}
+
+.addmovie input{
+    width:32vw;
+    height:4vh;
+    border-radius:25px;
+    font-size:1.5vh;
+    padding:0.5vh 3vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:white;
+    background-color: rgba(214, 212, 255, 0.18);
+    box-shadow: 0 0 10px rgba(88, 86, 214, 0.1);
+    border:1.5px solid grey;
+    outline: none;
+
+    
+
+
+}
+
+.whycon{
+    font-size:2.5vh;
+}
+
+.whycon i{
+    color:white;
+    size:2vh;
+    position:absolute;
+    left:1.5vh;
+    top:1.4vh;
+}
+
+.addbtn{
+    width:3vw;
+    height:4vh;
+    border-radius:30px;
+    font-size:1.5vh;
+    outline:none;
+    color:white;
+    background-color: rgb(115, 8, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 0 10px rgba(88, 86, 214, 0.1);
+    font-weight: 700;
+    position: relative;
+    left:1.7vw;
+
+
+}
+
+.title1{
+    color:aliceblue;
+    font-size:3vh;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    position: relative;
+
+
+}
+
+
+.box4{
+    width:90vw;
+    height:28vh;
+    display:flex;
+    flex-direction:row;
+    position: relative;
+    gap:3.5vw;
+    align-items:center;
+    justify-content: space-evenly;
+}
+
+.box5{
+    width:13vw;
+    height:24vh;
+    border-radius:25px;
+    position: relative;
+    background-color: rgba(214, 212, 255, 0.075);
+    box-shadow: 0 0 15px rgba(105, 47, 214, 0.808);
+    
+
+}
+
+.box6{
+    display: flex;
+    flex-direction: column;
+    width:13vw;
+    height:8vh;
+    position:absolute;
+    top:16vh;
+    border-radius: 25px
+}
+
+.trash{
+    font-size:3vh;
+}
+
+.trash i{
+    color:red;
+    position:absolute;
+    left:11vw;
+    top:2vh;
+    
+}
+
+.moviename{
+    color: aliceblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size:1.8vh;
+    position:relative;
+    left:1.5vh;
+    top:1.5vh;
+    font-weight: 800;
+}
+
+.year{
+    color: aliceblue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    font-size:1.35vh;
+    position:absolute;
+    top:4vh;
+    left:0.8vw;
+    font-weight: 800;
+    
+}
+
+.imag{
+    width:13vw;
+    height:16vh;
+    border-radius: 25px;
+}
